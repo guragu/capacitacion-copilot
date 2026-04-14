@@ -2,7 +2,7 @@
 bin/
 obj/
 
-CopilotDemo3.Tests
+.github
 
 # Visual Studio / VS Code
 .vs/

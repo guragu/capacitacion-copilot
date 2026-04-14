@@ -1,0 +1,11 @@
+Genera un método en C# dentro de una clase PaymentService para calcular el total final de una compra.
+
+Requisitos:
+- El método debe llamarse CalculateFinalTotal
+- Debe recibir decimal subtotal y decimal discountPercentage
+- Validar subtotal >= 0
+- Validar descuento entre 0 y 100
+- Aplicar primero descuento y después impuesto del 16%
+- Regresar decimal
+- Lanzar ArgumentException si los datos son inválidos
+- Usar nombres claros y código legible
